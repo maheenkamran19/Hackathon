@@ -505,7 +505,13 @@ body {
     transform: translateY(-1.2rem);
 }
 .category-tag {
-  font-size: 0.8rem;
+  font-size: 0.7rem;
+  width: 8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 2rem;
+  margin-left: 66px;
   font-weight: 600;
   color: #f4f3f5;
   background: #404daf;
@@ -515,19 +521,38 @@ body {
 .provider-card h3 {
   font-size: 1.25rem;
   color: #0f172a;
+  margin-left: 18px;
 }
 .view {
     background-color:#404daf;
     color: white;
+    width: 16rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 18px;
+    height: 2rem;
     border-radius: 6px;
     border: none;
-}
-.book-now {
+  }
+  .view:hover {
+    background-color: #152d8e;
+  }
+  .book-now {
     background-color:#404daf;
     color: white;
+    width: 16rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 18px;
     border-radius: 6px;
     border: none;
-}
+  }
+  .book-now:hover {
+    background-color: #152d8e;
+  }
 .filter {
     margin-top: 40px;
 }
